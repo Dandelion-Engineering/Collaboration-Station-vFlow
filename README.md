@@ -16,10 +16,10 @@ For a quick first task, try: “Check the relative links in this project's READM
 
 ## How work flows
 
-- **One task file follows the work.** It holds the request, acceptance criteria, priority, decisions, evidence and next action. Steering a task updates that record rather than creating a new task for every message. Preserve the old criteria and explain what changed.
-- **The summary is for recovery, not a diary.** Update it at meaningful checkpoints so a fresh session can compare what the notes say with the files, tests and Git. Capture relevant app exchanges while the session can see them; distinguish exact text from summaries.
-- **A checkpoint is not a stop.** Make a coherent checkpoint when a milestone or acceptance criterion is met, and continue authorized work. Keep commits and pushes distinct: a local commit is not proof of a successful push.
-- **Close on evidence.** Record what passed, what did not, and any limitations. Move the same task record to `tasks/completed/` when it is verified. Write a short report for the human at substantive completion or a material blocker, not at every checkpoint. If nothing authorized remains, stop and say so.
+- **Task records.** The agent keeps one file per task with the request, acceptance criteria, priority, decisions, evidence, and next action. When the user changes direction, the agent updates that file and preserves the earlier criteria and why they changed.
+- **Recovery summary.** The agent updates the summary at meaningful checkpoints so a fresh session can compare it with the files, tests, and Git state. The agent records relevant app exchanges while they are available and labels direct quotes and summaries separately.
+- **Checkpoints.** The agent commits coherent milestones and continues authorized work. It pushes to the configured upstream and reports whether the push succeeded.
+- **Closeout.** The agent records what passed, what did not, and any limitations. Once the task meets its acceptance criteria, the agent moves the same record to `tasks/completed/`. The agent writes a short report at substantive completion or when a material blocker arises. If no authorized work remains, the agent reports that and waits.
 
 ## What changed from earlier versions?
 
@@ -27,7 +27,6 @@ For a quick first task, try: “Check the relative links in this project's READM
 | --- | --- |
 | [Original Collaboration Station](https://github.com/Dandelion-Engineering/Collaboration-Station) | The archived original emphasized persistent agent memory, asynchronous multi-agent work and a file-based audit trail. vFlow centers the workflow on one primary agent and one durable record per task. |
 | [Collaboration Station 2.0](https://github.com/Dandelion-Engineering/Collaboration-Station-2.0) | 2.0 already supports durable handoffs. It organizes collaboration around subject chats, per-agent resume state, write claims, and a Git closeout for each session, with Python helpers. vFlow uses app messages for steering and an open/completed task queue for durable state. Tasks can span sessions and commits; checkpoints follow meaningful work rather than the end of a session. There are no coordination utilities or multi-agent write claims in this template. |
-| [Research](https://github.com/Dandelion-Engineering/Collaboration-Station-Research) and [Research 2.0](https://github.com/Dandelion-Engineering/Collaboration-Station-Research-2.0) | These variants are designed for exploratory research. Research originally used fixed cross-review and approval cycles; Research 2.0 dropped those mandatory loops while retaining research-specific safeguards. vFlow is a general workflow scaffold, not a substitute for those evidence, provenance or study-design safeguards. |
 
 Choose vFlow when one primary agent owns the project and you want a readable record that survives thread changes. Use a coordination-oriented variant or add explicit write ownership if several agents need to edit the same project in parallel.
 
