@@ -4,11 +4,15 @@ Here is the newest version of Collaboration Station, a filesystem to manage cont
 
 This version works much better than previous versions that used multiple agents and required them to go through one whole session before stopping. I basically got rid of sessions completely and agents can now update and save the project as important work gets done. Also, now that agents can work for hours or days at a time and are good at checking their own work, a lot of the scaffold of previous Collaboration Station versions is unnecessary.
 
+---
+
+## Usage guide
+
 A small, task-centered workspace for a human and one primary AI agent. Give the agent work in its normal app, keep the task and evidence in the project folder, and let a fresh session pick up from that folder instead of reconstructing the old chat.
 
 vFlow is a Markdown template, not an app or a model. It does not launch agents, grant permissions, mirror chat automatically, or decide whether engineering work is correct. It ships without a runtime or package dependencies. Use an agent with access to the project folder and Git if you want versioned checkpoints and remote handoffs.
 
-## Start a project
+### Start a project
 
 1. Copy the contents into a **new project folder**, excluding the template repository's `.git` directory. For an existing project, add the scaffold selectively rather than overwriting its README or instructions.
 2. Fill in [Project Details.md](Project%20Details.md): the objective, constraints, tools, what the agent is allowed to do, and how you will decide it is done. Set up Git and your project's own upstream if you want pushed checkpoints. Verify the destination before pushing. Use your own review and approval rules.
@@ -18,14 +22,14 @@ vFlow is a Markdown template, not an app or a model. It does not launch agents, 
 
 For a quick first task, try: “Check the relative links in this project's README. Don't change files. Record which links you checked, which are broken, and which you couldn't verify.” That's a bounded outcome with evidence you can inspect.
 
-## How work flows
+### How work flows
 
 - **Task records.** The agent keeps one file per task with the request, acceptance criteria, priority, decisions, evidence, and next action. When the user changes direction, the agent updates that file and preserves the earlier criteria and why they changed.
 - **Recovery summary.** The agent updates the summary at meaningful checkpoints so a fresh session can compare it with the files, tests, and Git state. The agent records relevant app exchanges while they are available and labels direct quotes and summaries separately.
 - **Checkpoints.** The agent commits coherent milestones and continues authorized work. It pushes to the configured upstream and reports whether the push succeeded.
 - **Closeout.** The agent records what passed, what did not, and any limitations. Once the task meets its acceptance criteria, the agent moves the same record to `tasks/completed/`. The agent writes a short report at substantive completion or when a material blocker arises. If no authorized work remains, the agent reports that and waits.
 
-## What changed from earlier versions?
+### What changed from earlier versions?
 
 | Earlier version | What vFlow does differently |
 | --- | --- |
@@ -34,7 +38,7 @@ For a quick first task, try: “Check the relative links in this project's READM
 
 Choose vFlow when one primary agent owns the project and you want a readable record that survives thread changes. Use a coordination-oriented variant or add explicit write ownership if several agents need to edit the same project in parallel.
 
-## File map
+### File map
 
 ```text
 .
