@@ -59,3 +59,11 @@ Choose vFlow when one primary agent owns the project and you want a readable rec
 ```
 
 Maintained by [Dandelion Engineering](https://github.com/Dandelion-Engineering).
+
+## License
+
+The vFlow Markdown template and documentation are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE), to the extent Dandelion Engineering holds rights in them. You may copy, adapt, and share them, including commercially, if you give appropriate credit, link to the [license](https://creativecommons.org/licenses/by/4.0/), and indicate changes.
+
+Suggested credit: *Collaboration Station vFlow by Dandelion Engineering, licensed under CC BY 4.0. Adapted where noted.*
+
+This license does not cover trademarks, third-party material, or project files and content you add to your own copy.
