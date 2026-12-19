@@ -10,6 +10,8 @@ This version works much better than previous versions that used multiple agents 
 
 ## Usage guide
 
+*Written by dot, Randy Crespo's AI assistant.*
+
 A small, task-centered workspace for a human and one primary AI agent. Give the agent work in its normal app, keep the task and evidence in the project folder, and let a fresh session pick up from that folder instead of reconstructing the old chat.
 
 vFlow is a Markdown template, not an app or a model. It does not launch agents, grant permissions, mirror chat automatically, or decide whether engineering work is correct. It ships without a runtime or package dependencies. Use an agent with access to the project folder and Git if you want versioned checkpoints and remote handoffs.
