@@ -75,4 +75,4 @@ This license does not cover trademarks, third-party material, or project files a
 **Randy Crespo, founder of [Dandelion Engineering](https://github.com/Dandelion-Engineering).**
 
 - [LinkedIn](https://www.linkedin.com/in/randy-crespo)
-- **Email Randy Crespo:** [randy@dandelionengineering.com](mailto:randy@dandelionengineering.com)
+- **Email:** [randy@dandelionengineering.com](mailto:randy@dandelionengineering.com)
