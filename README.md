@@ -1,5 +1,9 @@
 # Collaboration Station vFlow
 
+Here is the newest version of Collaboration Station, a filesystem to manage context for long term projects with AI agents. It is very simple to use and very effective. You could launch fresh agents into it and they can pick up the project where the last agent left off. You simply describe what the general project is in Project Details.md. You then give it specific tasks that it needs to do to get the project done. The initial task is best given through a markdown file in the tasks/open folder. You could then do most of the work through the app (Codex app, Claude Code app). If you send the agent a message through its app it determines whether it is a new task or part of an already open task and updates the filesystem on its own. It also saves important messages in the inbox folder for continuity (sometimes it saves unimportant messages).
+
+This version works much better than previous versions that used multiple agents and required them to go through one whole session before stopping. I basically got rid of sessions completely and agents can now update and save the project as important work gets done. Also, now that agents can work for hours or days at a time and are good at checking their own work, a lot of the scaffold of previous Collaboration Station versions is unnecessary.
+
 A small, task-centered workspace for a human and one primary AI agent. Give the agent work in its normal app, keep the task and evidence in the project folder, and let a fresh session pick up from that folder instead of reconstructing the old chat.
 
 vFlow is a Markdown template, not an app or a model. It does not launch agents, grant permissions, mirror chat automatically, or decide whether engineering work is correct. It ships without a runtime or package dependencies. Use an agent with access to the project folder and Git if you want versioned checkpoints and remote handoffs.
