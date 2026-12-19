@@ -1,0 +1,3 @@
+# Agent entry point
+
+Read Working Agreement.md, Project Details.md, Summary of Only Necessary Context.md, Operating Model.md, tasks/README.md and root directory README. On startup, check tasks/open/ for new and unfinished tasks. Reconcile their status with the summary, repository and Git state, then choose the highest-priority authorized task and carry on. If none exists, report that you are waiting for a task. Keep and regularly update a compact README in the project root directory that keeps track of all the folders and only the important files belonging to the project. The README should include a tree of the project. Follow the instructions in these files and do the authorized project work.
