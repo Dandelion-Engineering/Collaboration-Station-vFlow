@@ -69,3 +69,10 @@ The vFlow Markdown template and documentation are licensed under [Creative Commo
 Suggested credit: *Collaboration Station vFlow by Dandelion Engineering, licensed under CC BY 4.0. Adapted where noted.*
 
 This license does not cover trademarks, third-party material, or project files and content you add to your own copy.
+
+## Contact
+
+**Randy Crespo, founder of [Dandelion Engineering](https://github.com/Dandelion-Engineering).**
+
+- [LinkedIn](https://www.linkedin.com/in/randy-crespo)
+- [randy@dandelionengineering.com](mailto:randy@dandelionengineering.com)
